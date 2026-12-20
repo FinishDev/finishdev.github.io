@@ -1,0 +1,15 @@
+title: finishdev
+description: >-
+  6년 차 백엔드 개발자가 만든 업무 자동화와 AI 앱 출시 준비 기록
+url: "https://finishdev.github.io"
+baseurl: ""
+lang: ko
+author: finishdev
+timezone: Asia/Seoul
+permalink: /:year/:month/:day/:title/
+theme: minima
+github_username: FinishDev
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
