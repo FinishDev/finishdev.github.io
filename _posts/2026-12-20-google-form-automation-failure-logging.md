@@ -107,7 +107,7 @@ function dailyReminder() {
 - 일반 Gmail 계정: 하루 받는 사람 100명
 - Google Workspace: 하루 받는 사람 1,500명
 
-2026년 12월 기준 구글 공개 값이고, 바뀔 수 있습니다. 공식 한도표: https://developers.google.com/apps-script/guides/services/quotas
+2026년 12월 기준 구글 공개 값이고, 바뀔 수 있습니다. [공식 한도표](https://developers.google.com/apps-script/guides/services/quotas)에서 확인할 수 있습니다.
 
 **동시 접수**
 
@@ -126,6 +126,6 @@ function dailyReminder() {
 
 자동화는 "돌아간다"보다 **"멈추면 바로 안다"**가 더 중요하다고 생각합니다.
 
-예제 코드와 시트 사본 만들기 링크는 저장소 README에 있습니다: https://github.com/FinishDev/sheets-form-automation-example
+예제 코드와 시트 사본 만들기 링크는 [저장소 README](https://github.com/FinishDev/sheets-form-automation-example)에 있습니다.
 
-구글 시트·폼·Gmail 업무 자동화가 필요하시면 Fiverr 서비스에서 문의해 주세요: https://www.fiverr.com/finishdev/automate-google-sheets-with-apps-script-gmail-and-forms
+구글 시트·폼·Gmail 업무 자동화가 필요하시면 [Fiverr 서비스](https://www.fiverr.com/finishdev/automate-google-sheets-with-apps-script-gmail-and-forms)에서 문의해 주세요.
