@@ -8,4 +8,9 @@
   p, ul, ol, table, div.highlighter-rouge { margin-bottom: 32px; }
   li p, div.highlighter-rouge pre { margin-bottom: 0; }
   h2, h3 { margin-top: 48px; margin-bottom: 20px; }
+
+  // 그림과 캡션은 붙여서 함께 가운데 정렬
+  figure { margin: 0 0 32px; text-align: center; }
+  figure img { display: block; margin: 0 auto; }
+  figcaption { margin-top: 10px; font-size: 15px; font-style: italic; color: #666; }
 }

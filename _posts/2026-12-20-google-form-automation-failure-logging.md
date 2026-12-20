@@ -102,8 +102,7 @@ function dailyReminder() {
 
 메일 한도를 다 쓴 날에는 실패 알림도 보내지 못합니다. 그때도 로그에는 "실패 알림 메일도 보내지 못함"이 남습니다. 그래서 알림만 믿지 말고 **주 1회는 실행 로그 시트를 직접 확인**하기를 권합니다.
 
-![텅 빈 우편함 앞에 굳어 있는 지친 표정의 오리](https://finishdev.github.io/assets/images/2026-12-20-duck-empty-mailbox-480.jpg)
-*실패했다는 메일을 기다리는 중. 그 메일도 실패했다.*
+<figure><img src="https://finishdev.github.io/assets/images/2026-12-20-duck-empty-mailbox-480.jpg" alt="텅 빈 우편함 앞에 굳어 있는 지친 표정의 오리"><figcaption>실패했다는 메일을 기다리는 중. 그 메일도 실패했다.</figcaption></figure>
 
 **메일 한도**
 
