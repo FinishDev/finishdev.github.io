@@ -1,0 +1,11 @@
+---
+---
+
+@import "minima";
+
+// 문단 사이 여백을 기본(15px)보다 한 줄쯤 더 준다
+.post-content {
+  p, ul, ol, table, div.highlighter-rouge { margin-bottom: 32px; }
+  li p, div.highlighter-rouge pre { margin-bottom: 0; }
+  h2, h3 { margin-top: 48px; margin-bottom: 20px; }
+}
